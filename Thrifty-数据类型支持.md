@@ -1,7 +1,7 @@
-#### Swifty 数据类型
+#### Thrifty 数据类型
 ------
-Swift 支持标准的 [Thrift 数据类型](http://thrift.apache.org/docs/types)，提供了 Thrift 到 C# 映射，除了标准映射外提供了额外的可用 C# 类型。
-下表显示了 Swifty （version : 2.0.1）支持的数据类型：
+Thrifty 支持标准的 [Thrift 数据类型](http://thrift.apache.org/docs/types)，提供了 Thrift 到 C# 映射，除了标准映射外提供了额外的可用 C# 类型。
+下表显示了 Thrifty 支持的数据类型：
 
 **基础类型**
 
@@ -21,10 +21,10 @@ Swift 支持标准的 [Thrift 数据类型](http://thrift.apache.org/docs/types)
 |       Decimal*  |   string   |    128 位数据类型
 
 
-原生 thrift 协议基础类型支持数组 ，例如支持 int[], long[]，但并**不支持 string[]**（Swifty 通过 list 类型来实现 string[] 支持）。
+原生 thrift 协议基础类型支持数组 ，例如支持 int[], long[]，但并**不支持 string[]**（Thrifty 通过 list 类型来实现 string[] 支持）。
 
 
-*提示：带 *  的类型不是 thrift 原生支持的数据类型，swifty 通过特定模拟来实现。*
+*提示：带 *  的类型不是 thrift 原生支持的数据类型，Thrifty 通过特定模拟来实现。*
 
 `注意：DateTime 类型最终以1970 年 1 月 1 日 00:00:00 (UTC) 以来所经历的毫秒间隔数，代码可表示为:`
 

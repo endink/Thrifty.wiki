@@ -48,7 +48,7 @@ Thrifty 支持标准的 [Thrift 数据类型](http://thrift.apache.org/docs/type
 |-----------------------------|---------------|-----------------
 |          Object       |       strcut        |    对象 
 
-*关于结构定义，[点击这里](how-to-create-struct.md)了解详细信息**
+*关于结构定义，[点击这里](使用-Thrifty-定义-thrift-结构)了解详细信息**
 
 **异常**
 
